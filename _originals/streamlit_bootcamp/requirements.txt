@@ -1,0 +1,8 @@
+# requirements.txt for Streamlit Bootcamp project
+streamlit>=1.38
+nbformat
+pandas
+numpy
+matplotlib
+seaborn
+plotly

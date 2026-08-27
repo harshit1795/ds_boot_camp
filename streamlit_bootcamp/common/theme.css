@@ -1,0 +1,37 @@
+/* Streamlit Shared Theme */
+:root {
+  --primary-color: #4B6CB7; /* deep blue */
+  --accent-color: #FF6F61; /* coral */
+  --background-color: #F5F7FA; /* light gray */
+  --text-color: #212529;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: 'Inter', sans-serif;
+}
+
+/* Glass‑morphism card */
+.card {
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 12px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+/* Streamlit widget tweaks */
+.stButton > button {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+}
+
+.stSelectbox > div {
+  border-color: var(--primary-color);
+}
